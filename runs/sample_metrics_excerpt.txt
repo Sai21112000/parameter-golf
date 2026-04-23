@@ -1,0 +1,6 @@
+# Excerpt from wall-clock capped RunPod runs (for traceability)
+# Not a full training log.
+
+stopping_early: wallclock_cap train_time:600118ms step:1094/20000
+final_int8_zlib_roundtrip val_loss:2.2708 val_bpb:1.3449 eval_time:11105ms
+final_int8_zlib_roundtrip_exact val_loss:2.27084099 val_bpb:1.34491994
